@@ -1,7 +1,8 @@
 # Welcome to Gta V Online Resource app!
 
-App was generated using Ionic Framework and is based on a game called "Grand Theft Auto V" Online version. Gta V Online gives you the privilege to play online with friends. I have chosen to do this app as it has many cool features to talk about. There are not many resource app on Gta V at the moment, so I thought this could be a good idea. By saying "resource" I mean that it gives you information about the app, gives you information on the app and the features it has eg. the vehicles, weapons and properties. 
+![logo](https://github.com/ForeignBoyo/G00366895/blob/master/src/assets/img/dynasty-logo.jpg)
 
+App was generated using Ionic Framework and is based on a game called "Grand Theft Auto V" Online version. Gta V Online gives you the privilege to play online with friends. I have chosen to do this app as it has many cool features to talk about. There are not many resource app on Gta V at the moment, so I thought this could be a good idea. By saying "resource" I mean that it gives you information about the app, gives you information on the app and the features it has eg. the vehicles, weapons and properties. 
 
 ***
 **Requirements**
@@ -41,7 +42,7 @@ This page is the page of the properties from the game. There is a range of diffe
 
 ## vehicles
 This page is the page of the vehicle and it's used as navigation to another pages. By clicking the button "vehicles" it will take user to the "vehicle" page that has two different buttons and the buttons are "continue to legendary motors" and another "continue to southern sanandreas".
- 
+
 ## weapons
 This is the page of weapons that are in-game. By clicking the button "weapons" it will take the user to a page with different range of weapons that includes the image and price of the weapon.
 
