@@ -28,8 +28,11 @@ The page home is the main page of the application that holds different buttons t
 
 **There is also another button called "Flashlight" which is the plugin that we have been asked to do. This is plugin that allows the app to access the flashlight of your phone.**
 
+![legendary](https://github.com/ForeignBoyo/G00366895/blob/master/src/assets/img/legendLogo.PNG)
 ## Legendary 
 This page is the page of legendary sports that has some of the most famous vehicles in game. There is 20 different vehicles in different price range. When user goes into that page he will she the pages banner and multiple cars. There will be a image of the car and the price of it. 
+
+![southern](https://github.com/ForeignBoyo/G00366895/blob/master/src/assets/img/southernLogo.PNG)
 
 ## Southern
 This page is the page of the Southern Sanandreas superautos that also have some vehicles from game, I have picked 20 cars and added them into this app. There are also from different price range and have image of it and price.
@@ -37,11 +40,15 @@ This page is the page of the Southern Sanandreas superautos that also have some 
 ## news
 This page is actually meant to be called "movie" because I was planning on doing new api but for some reason the news api wasn't working and outputting anything to the screen. I ended up using the movie api and adding additional features such as search bar that looks for the title of the movie and outputs it to the screen.
 
+![dynasty](https://github.com/ForeignBoyo/G00366895/blob/master/src/assets/img/dynasty-new.png)
+
 ## properties
 This page is the page of the properties from the game. There is a range of different properties such as: Apartments, Arcades and Bunkers that are available to purchase in-game. In this page the user can look at different properties that are available to purchase and give a clear idea on the prices. I have picked few different properties and added some information about them. User will see a image of the property, the name of the property, price and vehicle capacity. 
 
 ## vehicles
 This page is the page of the vehicle and it's used as navigation to another pages. By clicking the button "vehicles" it will take user to the "vehicle" page that has two different buttons and the buttons are "continue to legendary motors" and another "continue to southern sanandreas".
+
+![ammo](https://github.com/ForeignBoyo/G00366895/blob/master/src/assets/img/ammu_nation.png)
 
 ## weapons
 This is the page of weapons that are in-game. By clicking the button "weapons" it will take the user to a page with different range of weapons that includes the image and price of the weapon.
