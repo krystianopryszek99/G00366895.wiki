@@ -2,7 +2,7 @@
 
 ![logo](https://github.com/ForeignBoyo/G00366895/blob/master/src/assets/img/dynasty-logo.jpg)
 
-App was generated using Ionic Framework and is based on a game called "Grand Theft Auto V" Online version. Gta V Online gives you the privilege to play online with friends. I have chosen to do this app as it has many cool features to talk about. There are not many resource app on Gta V at the moment, so I thought this could be a good idea. By saying "resource" I mean that it gives you information about the app, gives you information on the app and the features it has eg. the vehicles, weapons and properties. 
+This app was generated using Ionic Framework version 5.0.2 and it's based on a game called "Grand Theft Auto V" Online version. Gta V Online gives you the privilege to play online with friends. I have chosen this idea as it has many cool features to talk about. There are not many resource applications on Gta V at the moment, so I thought this could be a good idea. By saying "resource" I mean that it gives you information about the game and the available content that it has eg. the vehicles, weapons and properties. 
 
 ***
 **Requirements**
